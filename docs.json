@@ -1,1 +1,206 @@
-{"$schema":"https://mintlify.com/docs.json","colors":{"dark":"#4a0fc4","light":"#8b5cf6","primary":"#5e17eb"},"description":"Biblioteca de ayuda de Zystria: el sistema completo de tu negocio explicado en lenguaje claro. Que te entren más clientes, que nadie se enfríe, que cerrar sea fácil, que te recomienden y que los viejos vuelvan.","favicon":"/favicon.png","logo":{"dark":"/logo.png","light":"/logo.png"},"name":"Zystria","navbar":{"links":[{"href":"https://zystria.pages.dev","label":"Sitio web"}],"primary":{"href":"https://wa.me/50685140781","label":"Escribinos por WhatsApp","type":"button"}},"navigation":{"languages":[{"default":true,"groups":[{"group":"Empezar","pages":["index","primeros-pasos","como-funciona-todo"]},{"group":"Que te entren más clientes","pages":["paginas-y-formularios","llamadas-que-no-se-pierden","anuncios-y-redes","qr-y-captacion","charlas-y-clases"]},{"group":"Que nadie se enfríe","pages":["agente-whatsapp","conversaciones","seguimiento-automatico","citas-y-agenda","contactos"]},{"group":"Que cerrar sea fácil","pages":["cotizaciones-y-propuestas","seguimiento-cotizaciones","cobros-y-pagos","cursos-y-membresias","tarjetas-de-regalo-y-puntos"]},{"group":"Que te recomienden","pages":["resenas-google","referidos-y-comunidad"]},{"group":"Que los viejos vuelvan","pages":["campanas-y-reactivacion","listas-inteligentes"]},{"group":"Tu día a día","pages":["app-movil","reportes"]},{"group":"Tu plan y ayuda","pages":["tu-plan","soporte","preguntas-frecuentes","novedades"]}],"language":"es"}]},"theme":"mint"}
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "colors": {
+    "dark": "#4a0fc4",
+    "light": "#8b5cf6",
+    "primary": "#5e17eb"
+  },
+  "description": "Biblioteca de ayuda de Zystria: el sistema completo de tu negocio explicado en lenguaje claro. Que te entren más clientes, que nadie se enfríe, que cerrar sea fácil, que te recomienden y que los viejos vuelvan.",
+  "favicon": "/favicon.png",
+  "logo": {
+    "dark": "/logo.png",
+    "light": "/logo.png"
+  },
+  "name": "Zystria",
+  "navbar": {
+    "links": [
+      {
+        "href": "https://zystria.pages.dev",
+        "label": "Sitio web"
+      }
+    ],
+    "primary": {
+      "href": "https://wa.me/50685140781",
+      "label": "Escribinos por WhatsApp",
+      "type": "button"
+    }
+  },
+  "navigation": {
+    "languages": [
+      {
+        "default": true,
+        "groups": [
+          {
+            "group": "Empezar",
+            "pages": [
+              "index",
+              "primeros-pasos",
+              "como-funciona-todo"
+            ]
+          },
+          {
+            "group": "Que te entren más clientes",
+            "pages": [
+              "paginas-y-formularios",
+              "llamadas-que-no-se-pierden",
+              "anuncios-y-redes",
+              "qr-y-captacion",
+              "charlas-y-clases"
+            ]
+          },
+          {
+            "group": "Que nadie se enfríe",
+            "pages": [
+              "agente-whatsapp",
+              "conversaciones",
+              "seguimiento-automatico",
+              "citas-y-agenda",
+              "contactos"
+            ]
+          },
+          {
+            "group": "Que cerrar sea fácil",
+            "pages": [
+              "cotizaciones-y-propuestas",
+              "seguimiento-cotizaciones",
+              "cobros-y-pagos",
+              "cursos-y-membresias",
+              "tarjetas-de-regalo-y-puntos"
+            ]
+          },
+          {
+            "group": "Que te recomienden",
+            "pages": [
+              "resenas-google",
+              "referidos-y-comunidad"
+            ]
+          },
+          {
+            "group": "Que los viejos vuelvan",
+            "pages": [
+              "campanas-y-reactivacion",
+              "listas-inteligentes"
+            ]
+          },
+          {
+            "group": "Tu día a día",
+            "pages": [
+              "app-movil",
+              "reportes"
+            ]
+          },
+          {
+            "group": "Tu plan y ayuda",
+            "pages": [
+              "tu-plan",
+              "soporte",
+              "preguntas-frecuentes",
+              "novedades"
+            ]
+          }
+        ],
+        "language": "es",
+        "navbar": {
+          "links": [
+            {
+              "href": "https://zystria.pages.dev",
+              "label": "Sitio web"
+            }
+          ],
+          "primary": {
+            "href": "https://wa.me/50685140781",
+            "label": "Escribinos por WhatsApp",
+            "type": "button"
+          }
+        }
+      },
+      {
+        "language": "en",
+        "navbar": {
+          "links": [
+            {
+              "href": "https://zystria.pages.dev",
+              "label": "Website"
+            }
+          ],
+          "primary": {
+            "href": "https://wa.me/50685140781",
+            "label": "Message us on WhatsApp",
+            "type": "button"
+          }
+        },
+        "groups": [
+          {
+            "group": "Getting started",
+            "pages": [
+              "en/index",
+              "en/primeros-pasos",
+              "en/como-funciona-todo"
+            ]
+          },
+          {
+            "group": "Get more customers",
+            "pages": [
+              "en/paginas-y-formularios",
+              "en/llamadas-que-no-se-pierden",
+              "en/anuncios-y-redes",
+              "en/qr-y-captacion",
+              "en/charlas-y-clases"
+            ]
+          },
+          {
+            "group": "Never let anyone go cold",
+            "pages": [
+              "en/agente-whatsapp",
+              "en/conversaciones",
+              "en/seguimiento-automatico",
+              "en/citas-y-agenda",
+              "en/contactos"
+            ]
+          },
+          {
+            "group": "Make closing easy",
+            "pages": [
+              "en/cotizaciones-y-propuestas",
+              "en/seguimiento-cotizaciones",
+              "en/cobros-y-pagos",
+              "en/cursos-y-membresias",
+              "en/tarjetas-de-regalo-y-puntos"
+            ]
+          },
+          {
+            "group": "Get recommended",
+            "pages": [
+              "en/resenas-google",
+              "en/referidos-y-comunidad"
+            ]
+          },
+          {
+            "group": "Bring past customers back",
+            "pages": [
+              "en/campanas-y-reactivacion",
+              "en/listas-inteligentes"
+            ]
+          },
+          {
+            "group": "Your day to day",
+            "pages": [
+              "en/app-movil",
+              "en/reportes"
+            ]
+          },
+          {
+            "group": "Your plan and help",
+            "pages": [
+              "en/tu-plan",
+              "en/soporte",
+              "en/preguntas-frecuentes",
+              "en/novedades"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "theme": "mint"
+}
