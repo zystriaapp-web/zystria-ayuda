@@ -1,73 +1,73 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "version": 2,
-  "name": "Mintlify Starter Kit",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "dark": "#4a0fc4",
+    "light": "#8b5cf6",
+    "primary": "#5e17eb"
   },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
+  "description": "Biblioteca de ayuda de Zystria: guías en lenguaje claro para que ningún cliente de tu negocio se pierda. Agente de WhatsApp, citas, seguimiento de cotizaciones, reseñas de Google y reportes.",
+  "name": "Zystria",
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "href": "https://zystria.pages.dev",
+        "label": "Sitio web"
       }
     ],
     "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "href": "https://wa.me/50685140781",
+      "label": "Escribinos por WhatsApp",
+      "type": "button"
     }
   },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+  "navigation": {
+    "languages": [
+      {
+        "default": true,
+        "groups": [
+          {
+            "group": "Empezar",
+            "pages": [
+              "index",
+              "primeros-pasos"
+            ]
+          },
+          {
+            "group": "Tu día a día",
+            "pages": [
+              "agente-whatsapp",
+              "citas-y-agenda",
+              "seguimiento-cotizaciones",
+              "resenas-google",
+              "conversaciones",
+              "contactos"
+            ]
+          },
+          {
+            "group": "Resultados y app",
+            "pages": [
+              "reportes",
+              "app-movil"
+            ]
+          },
+          {
+            "group": "Tu plan y ayuda",
+            "pages": [
+              "tu-plan",
+              "preguntas-frecuentes",
+              "novedades",
+              "soporte"
+            ]
+          }
+        ],
+        "language": "es"
+      }
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
-  }
+  "theme": "mint",
+  "logo": {
+    "light": "/logo.png",
+    "dark": "/logo.png"
+  },
+  "favicon": "/favicon.png"
 }
